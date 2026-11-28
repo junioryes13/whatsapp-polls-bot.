@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Local secrets and configuration
+.env
+.env.local
+
+# WAHA local sessions, media, and runtime data
+.waha/
+
+# Logs
+*.log
+logs/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
